@@ -1,0 +1,52 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# Generated data and artifacts
+artifacts/
+demo_inputs/
+demo_outputs/
+logs/
+logs_1080p/
+logs_1080p_clip7/
+logs_1080p_clip7_final/
+logs_1080p_clip7_kan/
+logs_1080p_demo/
+logs_1080p_full/
+models/
+models_1080p/
+models_1080p_clip7/
+models_1080p_clip7_kan/
+models_1080p_clip7_psnr/
+models_1080p_demo/
+models_1080p_full/
+video_dataset/
+video_dataset_prepared/
+video_dataset_prepared_1080p/
+video_dataset_prepared_clip7/
+video_dataset_prepared_clip7_fromscratch/
+video_dataset_prepared_clip7_fromscratch_v2/
+video_dataset_prepared_clip7_fromscratch_v3/
+video_dataset_prepared_multiclip_v1/
+video_dataset_prepared_subset/
+video_dataset_prepared_trainrun/
+results.csv
+training_clip7_150epochs.log
+*.log
+
+# Kaggle export bundle archive
+kaggle_code_upload/sr_4k_kaggle.zip
